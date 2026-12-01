@@ -1,0 +1,1 @@
+{"devDependencies":{"tsx":"^4.0.0"},"name":"sell-ice-penguin-one-line","private":true,"scripts":{"start":"npx tsx main.ts"},"type":"module","version":"1.0.0"}
