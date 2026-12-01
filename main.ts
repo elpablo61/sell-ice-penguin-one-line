@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "Tuesday, 4:15, Lars sold a penguin named Bo a cube of ice as a dance floor. Bo slid once, bowed, and asked for the receipt.";
+  "At 9:20, Bea sold a penguin named Otto a block of ice as a portrait of himself. He stared at it a long minute, then paid double.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
